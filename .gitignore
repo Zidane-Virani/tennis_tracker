@@ -1,0 +1,60 @@
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+*.tflite
+*.weights
+
+# Training datasets and large image collections
+training/tennis_court_training/data/images/
+training/tennis-ball-detection-6/
+training/tennis_court_training.zip
+
+# Input/output videos and images
+input_videos/
+runs/
+
+# Python virtual environment
+venv/
+env/
+.env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Large data files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Model outputs
+models/
